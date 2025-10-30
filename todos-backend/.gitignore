@@ -1,10 +1,34 @@
-# Ignore environment variables
+# Node modules
+node_modules/
+
+# Environment variables
 .env
 
-# Node modules and logs (best practice)
-node_modules/
-npm-debug.log
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+.DS_Store
+
+# Coverage reports
+coverage/
+
+# Local environment settings
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+
+# IDE /
